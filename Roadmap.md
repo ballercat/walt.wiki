@@ -16,7 +16,8 @@
 - Promise Demo
 - NPM package [meta]
 - Webpack loader MVP
-- [Better "No ASI" warnings](https://github.com/ballercat/walt/issues/25) 🐛 
+- [Undefined type imports should throw](https://github.com/ballercat/walt/issues/20) 🐞 
+- [Better "No ASI" warnings](https://github.com/ballercat/walt/issues/25) 🐞 
 - [else if](https://github.com/ballercat/walt/issues/19) ✅ 
 - [Logical operators](https://github.com/ballercat/walt/issues/34)
 - [Bitwise operators](https://github.com/ballercat/walt/issues/33)
