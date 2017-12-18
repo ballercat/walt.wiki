@@ -1,3 +1,4 @@
+
 # Future 🦄 
 - Data section
 - Static strings
@@ -11,6 +12,10 @@
 - Function Object members via `indirect_call`
 - Improve metadata [internal][refactor]
 - Generators
+- Promise Demo
+- WebGL demo
+- Threads support
+- Native GC
 
 ## 0.3.0 - Next
 - Promise Demo
@@ -70,3 +75,8 @@
 * Types - wasm built ins(i32/f32)
 * custom function type imports
 * Globals, Locals
+
+## Legend
+* 🐞 - bug
+* ✅ - finished
+* native - Part of WebAssembly spec
