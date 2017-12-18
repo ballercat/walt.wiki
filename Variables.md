@@ -1,12 +1,11 @@
-# Variables
 
-`<global|const>? <type> <identifier>`
+`<const|let>: <type> <identifier>`
 
 1. Each variable declaration must begin with either:
 
-* `const` keyword, indicating a constant variable. Optional
-* `global` keyword, indicating a global variable. Optional
-  * `global` declarations can only be made at [global scope](./scope.md#global)
+* `const` keyword, indicating a constant variable. Pretty sure only globals can be "truy" const, but the compiler can warn.
+* `let` keyword
+* global declarations can only be made at [global scope](./scope.md#global)
 * `i32|i64|f32|f64` type
 
 2. Followed by the *identifier*
