@@ -1,0 +1,71 @@
+# Future 🦄 
+- Data section
+- Static strings
+- Custom string types (maybe)
+- Global config [meta][refactor]
+- Docs [ongoing]
+- lhs expression type inference
+- function level type inference 
+- [Name section [DX]](https://github.com/ballercat/walt/issues/21)
+- Expose native wasm math opcodes via `<native-type>.<opcodeName>`
+- Function Object members via `indirect_call`
+- Improve metadata [internal][refactor]
+- Generators
+
+## 0.3.0 - Next
+- Promise Demo
+- NPM package [meta]
+- Webpack loader MVP
+- [Better "No ASI" warnings](https://github.com/ballercat/walt/issues/25) 🐛 
+- [else if](https://github.com/ballercat/walt/issues/19) ✅ 
+- [Logical operators](https://github.com/ballercat/walt/issues/34)
+- [Bitwise operators](https://github.com/ballercat/walt/issues/33)
+- [Dot operator](https://github.com/ballercat/walt/issues/28)
+- [Spread Operator](https://github.com/ballercat/walt/issues/23)
+
+## 0.2.1
+- Unary (-) operator
+
+## 0.2.0
+- sizeof
+- typecasts `(1 : f32), (0.5 : i32)` etc.
+- top-level typecasts for expressions
+- type promotions in math expressions
+- type safety and warnings in binary expressions
+- Canvas example
+- Increment/decrement and assign +=/-=
+- basic support for the break keyword
+- node mapper
+
+## 0.1.0
+- Stand-Alone `.walt` example files
+- Object literals generated into the binary
+- Object literal `.walt` example
+
+## 0.0.2
+
+* `CHANGELOG.md`
+* `Memory` pre-defined type
+* Object literal syntax parser
+* Single line comment
+* `Memory` type must be explicitly defined before memory can be used
+* Arrays can be indexed on any i32 offset
+* Removed `new` keyword support
+* Removed Implicit import of memory
+
+## 0.0.1 - The Genesis 
+
+* Examples
+* Tokenizer
+* Exports: functions, constant globals
+* Declarations
+* BinaryExpressions
+* Local Scope & Global Scope
+* Compile time warnings and errors
+* Function imports
+* Emitter
+* Exports
+* Functions
+* Types - wasm built ins(i32/f32)
+* custom function type imports
+* Globals, Locals
