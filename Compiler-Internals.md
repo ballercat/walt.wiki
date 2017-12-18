@@ -1,4 +1,11 @@
-TODO
+## Notes
+* WebAssembly spec https://github.com/WebAssembly/wabt
+* WebAssembly Text format semantics. https://github.com/WebAssembly/design/blob/master/Semantics.md
+* WebAssembly semantics test suite https://github.com/WebAssembly/spec/tree/master/test/core
+* WebAssembly Binary Toolkit https://github.com/WebAssembly/wabt.
+* S-syntax https://github.com/WebAssembly/spec/tree/master/interpreter#s-expression-syntax
+* WAS Syntax experiment from Mozilla https://github.com/mbebenita/was
+
 ## Reference Grammar
 Not an exhaustive grammar but helps to understand how the compiler works. Was done as an exercise to get the parser off the ground. **Pretty out of date by now.**
 
@@ -72,11 +79,3 @@ _chars_ -> _chars_ _char_ | _char_ | _e_
 
 _char_ -> **UTF-8**
 
-
-## Notes
-* WebAssembly spec https://github.com/WebAssembly/wabt
-* WebAssembly Text format semantics. https://github.com/WebAssembly/design/blob/master/Semantics.md
-* WebAssembly semantics test suite https://github.com/WebAssembly/spec/tree/master/test/core
-* WebAssembly Binary Toolkit https://github.com/WebAssembly/wabt.
-* S-syntax https://github.com/WebAssembly/spec/tree/master/interpreter#s-expression-syntax
-* WAS Syntax experiment from Mozilla https://github.com/mbebenita/was
