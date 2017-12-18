@@ -1,3 +1,19 @@
+## Reserved Keywords
+
+Initial release of Walt has very few keywords.
+
+* `let`, `const`, `type` - Declarations
+* `import`, `export` - Imports and exports
+* `function`, `return` - Functions and return statements
+* `i32`, `i64`, `f32`, `f64` - Built in types
+* `void` - is a custom label used to indicate functions which return nothing (because it's easy to parse). It's compiled out of the final binary.
+* `module` - reserved for :unicorn: future features
+* `memory`, 'Memory' - reserved for memory declarations and operations
+
+All s-expression-syntax words are reserved and can be written directly into `.walt` scripts. 🦄 
+
+## Syntax
+
 Initial grammar definition is provided in [Compiler Internals](https://github.com/ballercat/walt/wiki/Compiler-Internals).
 
 ### Statements and Expressions
