@@ -19,7 +19,7 @@
 
 ## 0.3.0 - Next
 - Promise Demo
-- [NPM package [meta]](https://github.com/ballercat/walt/pull/52)
+- [Monorepo, npm package [meta]](https://github.com/ballercat/walt/pull/53) ✅ 
 - [Remove generator calls out of the parser](https://github.com/ballercat/walt/issues/51)
 - [Static Type Checker](https://github.com/ballercat/walt/issues/49)
 - [Webpack loader MVP](https://github.com/ballercat/walt/issues/50)
