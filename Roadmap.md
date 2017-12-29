@@ -22,14 +22,14 @@
 - [Monorepo, npm package [meta]](https://github.com/ballercat/walt/pull/53) ✅ 
 - [Remove generator calls out of the parser](https://github.com/ballercat/walt/issues/51)
 - [Static Type Checker](https://github.com/ballercat/walt/issues/49)
-- [Webpack loader MVP](https://github.com/ballercat/walt/issues/50)
+- [Webpack loader MVP](https://github.com/ballercat/walt/issues/50) 🔨 
 - [Array Type function arguments](https://github.com/ballercat/walt/issues/43) 🔨 
 - [Undefined type imports should throw](https://github.com/ballercat/walt/issues/20) 🐞 
 - [Better "No ASI" warnings](https://github.com/ballercat/walt/issues/25) 🐞 
 - [else if](https://github.com/ballercat/walt/issues/19) ✅ 
 - [Logical operators](https://github.com/ballercat/walt/issues/34) ✅ 
 - [Bitwise operators](https://github.com/ballercat/walt/issues/33) ✅ 
-- [Dot operator](https://github.com/ballercat/walt/issues/28)  
+- [Dot operator](https://github.com/ballercat/walt/issues/28) 🔨 
 - [Spread Operator](https://github.com/ballercat/walt/issues/23)  
 - [Numbers inside identifiers](https://github.com/ballercat/walt/issues/42) 🐞 ✅ 
 - [64 bit local function vars](https://github.com/ballercat/walt/issues/40) 🐞 ✅ 
