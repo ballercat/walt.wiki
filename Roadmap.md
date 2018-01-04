@@ -21,7 +21,7 @@
 - Promise Demo
 - [Monorepo, npm package [meta]](https://github.com/ballercat/walt/pull/53) ✅ 
 - [Remove generator calls out of the parser](https://github.com/ballercat/walt/issues/51) ✅ 
-- [Static Type Checker](https://github.com/ballercat/walt/issues/49)
+- [Static Type Checker](https://github.com/ballercat/walt/issues/49) ✅ 
 - [Webpack loader MVP](https://github.com/ballercat/walt/issues/50) ✅ 
 - [Array Type function arguments](https://github.com/ballercat/walt/issues/43) 🔨 
 - [Undefined type imports should throw](https://github.com/ballercat/walt/issues/20) 🐞 
