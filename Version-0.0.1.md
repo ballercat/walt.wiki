@@ -1,3 +1,5 @@
+# THIS IS DEPRECATED
+This info is here only for historical reasons.
 
 ## ;
 
