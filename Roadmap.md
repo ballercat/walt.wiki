@@ -30,7 +30,7 @@
 - [Logical operators](https://github.com/ballercat/walt/issues/34) ✅ 
 - [Bitwise operators](https://github.com/ballercat/walt/issues/33) ✅ 
 - [Dot operator](https://github.com/ballercat/walt/issues/28) 🔨 
-- [Spread Operator](https://github.com/ballercat/walt/issues/23)  
+- [Spread Operator](https://github.com/ballercat/walt/issues/23) 🔨 
 - [Numbers inside identifiers](https://github.com/ballercat/walt/issues/42) 🐞 ✅ 
 - [64 bit local function vars](https://github.com/ballercat/walt/issues/40) 🐞 ✅ 
 
