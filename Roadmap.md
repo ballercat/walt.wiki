@@ -16,10 +16,9 @@
 - WebGL demo
 - Threads support
 - Native GC
-- Closures
 
 ## 0.3.0 - Next
-- Promise Demo
+- [Closures](https://github.com/ballercat/walt/pull/66) 🔨 
 - [Monorepo, npm package [meta]](https://github.com/ballercat/walt/pull/53) ✅ 
 - [Remove generator calls out of the parser](https://github.com/ballercat/walt/issues/51) ✅ 
 - [Semantic Analyzer](https://github.com/ballercat/walt/issues/49) ✅ 
