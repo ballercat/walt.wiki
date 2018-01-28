@@ -23,7 +23,7 @@
 - ✅[Remove generator calls out of the parser](https://github.com/ballercat/walt/issues/51) 
 - ✅[Semantic Analyzer](https://github.com/ballercat/walt/issues/49)
 - ✅[Webpack loader MVP](https://github.com/ballercat/walt/issues/50) 
-- 🔨[Array Type function arguments](https://github.com/ballercat/walt/issues/43) 
+- ✅[Array Type function arguments](https://github.com/ballercat/walt/issues/43) 
 - 🐞[Undefined type imports should throw](https://github.com/ballercat/walt/issues/20) 
 - 🐞[Better "No ASI" warnings](https://github.com/ballercat/walt/issues/25)
 - ✅[else if](https://github.com/ballercat/walt/issues/19) 
