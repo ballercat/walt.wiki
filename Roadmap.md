@@ -17,7 +17,7 @@
 - Threads support
 - Native GC
 
-## 0.3.0 - Next
+## 0.3.0 - Alpha
 - [Closures](https://github.com/ballercat/walt/pull/66) ✅  
 - [Monorepo, npm package [meta]](https://github.com/ballercat/walt/pull/53) ✅ 
 - [Remove generator calls out of the parser](https://github.com/ballercat/walt/issues/51) ✅ 
