@@ -17,6 +17,8 @@
 - Threads support
 - Native GC
 
+## 0.4.0
+
 ## 0.3.0 - Alpha
 - ✅[Closures](https://github.com/ballercat/walt/pull/66) 
 - ✅[Monorepo, npm package [meta]](https://github.com/ballercat/walt/pull/53)
@@ -25,7 +27,7 @@
 - ✅[Webpack loader MVP](https://github.com/ballercat/walt/issues/50) 
 - ✅[Array Type function arguments](https://github.com/ballercat/walt/issues/43) 
 - ✅🐞[Undefined type imports should throw](https://github.com/ballercat/walt/issues/20) 
-- 🔨🐞[Better "No ASI" warnings](https://github.com/ballercat/walt/issues/25)
+- ✅[Better "No ASI" warnings](https://github.com/ballercat/walt/issues/25)
 - ✅[else if](https://github.com/ballercat/walt/issues/19) 
 - ✅[Logical operators](https://github.com/ballercat/walt/issues/34) 
 - ✅[Bitwise operators](https://github.com/ballercat/walt/issues/33) 
