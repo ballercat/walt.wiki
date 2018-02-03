@@ -1,3 +1,43 @@
+## Compiler Architecture
+
+```
+                           Source Code
+                                +
+                                |
+                          +-----v------+
+                    +-----+  Tokenizer |
+                    |     +------------+
+                    |
+      Token Stream  |
+                    |     +------------+
+                    +----->   Parser   +------+
+                          +------------+      |
+                                              | Abstract Syntax Tree
+                                              |     (no types)
+                          +------------+      |
+                     +----+  Semantics <------+
+                     |    +------------+
+       AST with type |
+        Information  |
+                     |    +------------+
+                     +---->  Validator +------+
+                          +------------+      |
+                                              |   Validation
+                                              | (types, syntax)
+                          +-------------+     |
+                     +----+  Generator  <-----+
+                     |    +-------------+
+   Intermediate Code |
+     Representation  |
+                     |    +-------------+
+                     +---->   Emiter    |
+                          +-------------+
+                                 |
+                                 v
+                              Binary
+```
+Walt uses a traditional compiler architecture, the pipeline is seen above. Each step in the pipeline is a pure function, transforming the input into a new object representing the program. The validator is a minor exception as it performs no transforms on the AST. The parser is a top-down [LL(1) parser](https://en.wikipedia.org/wiki/LL_parser).
+
 ## Notes
 * WebAssembly spec https://github.com/WebAssembly/wabt
 * WebAssembly Text format semantics. https://github.com/WebAssembly/design/blob/master/Semantics.md
