@@ -1,16 +1,11 @@
 
 # Future 🦄 
-- Data section
-- Static strings
 - Custom string types (maybe)
 - Global config [meta][refactor]
 - Docs [ongoing]
-- lhs expression type inference
+- LHS expression type inference
 - function level type inference 
-- [Name section [DX]](https://github.com/ballercat/walt/issues/21)
 - Expose native wasm math opcodes via `<native-type>.<opcodeName>`
-- Function Object members via `indirect_call`
-- Improve metadata [internal][refactor]
 - Generators
 - Promise Demo
 - WebGL demo
@@ -18,6 +13,12 @@
 - Native GC
 
 ## 0.4.0
+- Data section
+- Static strings, UTF-8
+- Improve metadata [internal][refactor]
+- [Nested struct, closures](https://github.com/ballercat/walt/issues/72)
+- [Name section [DX]](https://github.com/ballercat/walt/issues/21)
+- [Destructuring Assignment](https://github.com/ballercat/walt/issues/64)
 
 ## 0.3.0 - Alpha
 - ✅[Closures](https://github.com/ballercat/walt/pull/66) 
