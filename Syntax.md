@@ -1,16 +1,25 @@
-## Reserved Keywords
+## Basic Types
 
-Initial release of Walt has very few keywords.
+| Syntax |s-expression| Native?|
+|:-----:|:---:|:----:|
+| `i32` | `(i32)`| ✅ |
+| `f32` |`(f32)`| ✅ |
+| `i64` |`(i64)`| ✅ |
+| `f64` |`(f64)`| ✅ | 
 
-* `let`, `const`, `type` - Declarations
-* `import`, `export` - Imports and exports
-* `function`, `return` - Functions and return statements
-* `i32`, `i64`, `f32`, `f64` - Built in types
-* `void` - is a custom label used to indicate functions which return nothing (because it's easy to parse). It's compiled out of the final binary.
-* `module` - reserved for :unicorn: future features
-* `memory`, 'Memory' - reserved for memory declarations and operations
+Walt supports all of the native WebAssembly types. They can be used in expressions, assigned to variables, returned from frunctions, imported and exported from modules.
 
-All s-expression-syntax words are reserved and can be written directly into `.walt` scripts. 🦄 
+## Function Types
+
+| Syntax  |s-expression| Native?|
+|:-----:|:---:|:----:|
+| `type () => void` | `(type (func))`| ✅ |
+| `type (i32) => void` | `(type (func (param i32)))` | ✅  |
+| `type (i32) => i32` | `(type (func (param i32) (result i32)))` | ✅  |
+| `type lambda (i32) => i32` | `(type (func (param i32 i32) (result i32)))` | ❌  |
+
+Walt supports all native WebAssembly type definitions. Type definitions are necessary for module imports and function pointers. Lambdas are an exception as they are not natively supported by WebAssembly, a lambda type is encoded with an additional `i32` which is used a memory offset for the closure environment.
+
 
 ## Syntax
 
@@ -18,16 +27,16 @@ Initial grammar definition is provided in [Compiler Internals](https://github.co
 
 ### Statements and Expressions
 
-WAlt splits its syntax into statements and expressions (like JavaScript).
+Walt splits its syntax into statements and expressions (like JavaScript).
 
 ### Comments
 
-WAlt will support C99 style comments. Inline comments are supported currently ('//') but not comment blocks
+Walt will support C99 style comments. Inline comments are supported currently ('//') but not comment blocks
 (`/* */`).
 
 ### Functions
 
-Everything in WAlt as in WebAssembly must have a Type. Function are no exception to the rule. When a function is declared it's type is hoisted by the compiler behind the scenes. A function type is a list of parameters and a result type.
+Everything in Walt as in WebAssembly must have a Type. Functions are no exception to the rule. When a function is declared it's type is hoisted by the compiler behind the scenes. A function type is a list of parameters and a result type.
 
 :unicorn: Currently a custom function type syntax is not implemented, but is required in order to use custom-function imports.
 ```javascript
@@ -58,8 +67,8 @@ export function echoLater(x: i32): void {
 
 * Compiling the above example will require a `WebAssembly.Table` import to be provided in the imports object.
 
-Keep in mind that the `Function` parameter is encoded into a `i32` table index. This means that the `setTimeout` function
-must be a wrapper which can get the _real_ wasm function pointer from table object. Like so:
+Keep in mind that the `Function` parameter is encoded into an `i32` table index. This means that the `setTimeout` function
+must be a wrapper which can get the _real_ wasm function pointer from a table object. Like so:
 
 ```javascript
 {
@@ -75,18 +84,18 @@ must be a wrapper which can get the _real_ wasm function pointer from table obje
 Simple rules about objects and arrays.
 
 * Both arrays and objects are stored in the heap, NOT on the stack
-* WAlt has no built in memory functions like `new` or `delete`
+* Walt has no built-in memory functions like `new` or `delete`
 * There is no _special_ syntax for pointers, regular 32-bit address integers are used
 * Every object and array must be initialized with an address.
 * Every custom object must have a corresponding type definition
 * Object Type definitions are _not_ present in any way in the final binary output. They are used as compiler hints.
 * `type` keyword is used to create a new user-type. Types can be object or function types.
-* Dynamic keys are not allow/will not work.
+* Dynamic keys are not allowed/will not work.
 * _Except_ for arrays, which currently have no out-of-bounds checks.
 * Arrays of custom types are _not yet_ supported
-* WAlt **does not implicitly import Memory**, memory must be manually imported OR declared before any memory operations can be used.
+* Walt **does not implicitly import Memory**, memory must be manually imported OR declared before any memory operations can be used.
 
-Mainly these makes it easier to write a compiler for WAlt. Interop between JavaScript and WAlt becomes
+Mainly these makes it easier to write a compiler for Walt. Interop between JavaScript and Walt becomes
 simpler as well and the "syntax sugar" is kept to a minimum on top of the existing WebAssembly functionality.
 
 Before using arrays or objects memory must be declared
@@ -114,7 +123,7 @@ Object example:
 type FooType = { 'foo': i32 };
 
 // Objects must be initialized with an address
-// NOTE: WAlt runtime will _not_ perform any safety checks on this address
+// NOTE: Walt runtime will _not_ perform any safety checks on this address
 const foo: FooType = 0;
 
 // Property lookups are performed as string subscripts
@@ -127,9 +136,9 @@ someOtherFunction(foo); // (i32) => void
 
 ### Module
 
-Every WAlt file is compiled into a stand alone module. `module` is a reserved keyword
+Every Walt file is compiled into a stand-alone module. `module` is a reserved keyword
 
-### Importing WAlt from JavaScript
+### Importing Walt from JavaScript
 
 With an implemented loader it will be possible to pipe the output to `wasm-loader` allowing for code like this:
 
