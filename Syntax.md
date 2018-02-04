@@ -12,7 +12,7 @@ Walt supports all of the native WebAssembly types. They can be used in expressio
 ## Function Types
 
 | Syntax  |s-expression| Native?|
-|:-----:|:---:|:----:|
+|-----|---|----|
 | `type () => void` | `(type (func))`| ✅ |
 | `type (i32) => void` | `(type (func (param i32)))` | ✅  |
 | `type (i32) => i32` | `(type (func (param i32) (result i32)))` | ✅  |
@@ -23,7 +23,7 @@ Walt supports all native WebAssembly type definitions. Type definitions are nece
 ## Special Types
 
 | Syntax  |s-expression| Native?|
-|:-----:|:---:|:----:|
+|-----|---|----|
 | `const mem: Memory = { initial: 0, max: 1 }` | `(memory 0 1)`| ✅ |
 | `const table: Table = { initial: 1, max: 1, element: anyfunc }` | `(table 1 1 anyfunc)` | ✅  |
 
@@ -43,7 +43,7 @@ Array types are used to declare variables which will be used as arrays in the so
 ## Struct Types
 
 | Syntax  |s-expression| Native?|
-|:-----:|:---:|:----:|
+|-----|---|----|
 | `type abcs = { a: i32, b: i32, c: i32 }` | --- | ❌ |
 
 Struct types are used as compiler hints to Walt when assigning to and accessing structured data in memory.
