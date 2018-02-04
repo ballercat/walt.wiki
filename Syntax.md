@@ -48,9 +48,65 @@ Array types are used to declare variables which will be used as arrays in the so
 
 Struct types are used as compiler hints to Walt when assigning to and accessing structured data in memory.
 
-## Syntax
+## Declarations
 
-Initial grammar definition is provided in [Compiler Internals](https://github.com/ballercat/walt/wiki/Compiler-Internals).
+All declarations are created via `const` and `let`. The global or local scope is determined by where the variables are defined. Each declaration uses the _type-cast_ operator `:`. 🦄  _In the future, type inference will be available for left-hand-side of the declaration and the type operator will be optional._ 
+
+### With Globals
+| Syntax  |s-expression| Native?|
+|-----|---|----|
+| `const x: i32 = 0` | `(global i32 (i32.const 0))`  | ✅ |
+| `let x: i32 = 0` | `(global (mut i32) (i32.const 0))`  | ✅ |
+
+### With Function Locals
+| Syntax  |s-expression| Native?|
+|-----|---|----|
+| `const x: i32 = 0` | `(local i32) (set_local 0 (i32.const 0))`  | ❌ |
+| `let x: i32 = 0` | `(local i32) (set_local 0 (i32.const 0))`  | ✅ |
+
+Notice that both `const` and `let` compile into the same WebAssembly expression(s). This is because WebAssembly _has no native immutable locals_. Using `const` is a compiler hint, which will result in a compile-error if you attempt to re-assign to a `const` variable.
+
+### With Function, Object and Lambda types
+| Syntax  |s-expression| Native?|
+|-----|---|----|
+| `let ptr: FnType = 0` | `(local i32) (set_local 0 (i32.const 0))`  | ❌ |
+| `let obj: StructType = 0` | `(local i32) (set_local 0 (i32.const 0))`  | ❌ |
+| `let lambda: LambdaType = 0` | `(local i64) (set_local 0 (i64.const 0))`  | ❌ |
+
+Function pointers are encoded as a 32-bit table address. Struct variables are encoded as a 32-bit memory offset. Lambdas are a special case of a [fat pointer](https://www.quora.com/What-is-a-fat-pointer) containing both a memory offset(LSW) and a table index for the lambda used(MSW), encoded as a 64-bit integer.
+
+## Math
+| Syntax |s-expression| Native?|
+|:-----:|:---:|:----:|
+| `+` | `type.add`| ✅ |
+| `-` | `type.sub`| ✅ |
+| `/` | `type.div_s`| ✅ |
+| `*` | `type.mul`| ✅ | 
+| `%` | `type.rem_s`| ✅ | 
+| `&` | `type.and`| ✅ | 
+| `\|` | `type.or`| ✅ | 
+| `^` | `type.xor`| ✅ | 
+| `<<` | `type.shl`| ✅ | 
+| `>>` | `type.shr_s`| ✅ | 
+
+🦄 _In the future versions of Walt, all of the math operators will be exposed as function members of a native type. For example `i32.shr_u(x, y)`.
+
+## Type-casts and Promotions
+
+All operations in WebAssembly must adhere to the strict type of the operator. This means that mixing types requires every mismatched operand to be typecast as the type of the operation. This can get very tedious and fast as different type conversions require different typecasts. Walt makes this a bit easier by performing [type promotion](https://en.wikipedia.org/wiki/Type_conversion) in binary expressions behind the scenes. All types are promoted in an expression to the type with the highest expression _weight_.
+
+### Type Weights
+
+| Type |Weight|
+|:-----:|:---:|
+| `f64` | 4 |
+| `f32` | 3 |
+| `i64` | 2 |
+| `i32` | 1 |
+
+### Manual Type-casts
+
+TODO; `:` operator and output WebAssembly
 
 ### Statements and Expressions
 
@@ -58,8 +114,7 @@ Walt splits its syntax into statements and expressions (like JavaScript).
 
 ### Comments
 
-Walt will support C99 style comments. Inline comments are supported currently ('//') but not comment blocks
-(`/* */`).
+Walt supports JavaScript comments, inline comments `//` and multi-line comment blocks `/* */`.
 
 ### Functions
 
@@ -163,18 +218,6 @@ someOtherFunction(foo); // (i32) => void
 
 ### Module
 
-Every Walt file is compiled into a stand-alone module. `module` is a reserved keyword
+Every Walt file is compiled into a stand-alone module. `module` is a future-reserved keyword.
 
-### Importing Walt from JavaScript
-
-With an implemented loader it will be possible to pipe the output to `wasm-loader` allowing for code like this:
-
-```javascript
-import makeCounter from './counter'; // <-- a .walt file
-
-makeCounter() // returns a Promise
-  .then(result => {
-    console.log(result.exports.counter()); // 0, 1, 2, 3 etc.,
-  });
-```
 
