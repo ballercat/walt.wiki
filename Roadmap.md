@@ -1,7 +1,6 @@
 
 # Future 🦄 
 - Custom string types (maybe)
-- Global config [meta][refactor]
 - Docs [ongoing]
 - LHS expression type inference
 - function level type inference 
@@ -13,10 +12,12 @@
 - Native GC
 
 ## 0.4.0
+- CLI
+- Global config [meta][refactor]
 - Data section
 - Static strings, UTF-8
 - Improve metadata [internal][refactor]
-- [Nested struct, closures](https://github.com/ballercat/walt/issues/72)
+- [Nested structs, closures](https://github.com/ballercat/walt/issues/72)
 - [Name section [DX]](https://github.com/ballercat/walt/issues/21)
 - [Destructuring Assignment](https://github.com/ballercat/walt/issues/64)
 
