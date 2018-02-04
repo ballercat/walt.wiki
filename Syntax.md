@@ -7,7 +7,7 @@
 | `i64` |`(i64)`| ✅ |
 | `f64` |`(f64)`| ✅ | 
 
-Walt supports all of the native WebAssembly types. They can be used in expressions, assigned to variables, returned from frunctions, imported and exported from modules.
+Walt supports all of the native WebAssembly types. They can be used in expressions, assigned to variables, returned from functions, imported and exported from modules.
 
 ## Function Types
 
@@ -20,6 +20,33 @@ Walt supports all of the native WebAssembly types. They can be used in expressio
 
 Walt supports all native WebAssembly type definitions. Type definitions are necessary for module imports and function pointers. Lambdas are an exception as they are not natively supported by WebAssembly, a lambda type is encoded with an additional `i32` which is used as a memory offset for the closure environment.
 
+## Special Types
+
+| Syntax  |s-expression| Native?|
+|:-----:|:---:|:----:|
+| `const mem: Memory = { initial: 0, max: 1 }` | `(memory 0 1)`| ✅ |
+| `const table: Table = { initial: 1, max: 1, element: anyfunc }` | `(table 1 1 anyfunc)` | ✅  |
+
+`Memory` and `Table` types are used only to define the corresponding module header. Both can be used to import a table or memory from the environment, however.
+
+## Array Types
+
+| Syntax  |s-expression| Native?|
+|:-----:|:---:|:----:|
+| `i32[]` | `(i32)` | ❌ |
+| `f32[]` | `(f32)` | ❌ |
+| `i64[]` | `(i64)` | ❌ |
+| `f64[]` | `(f64)` | ❌ |
+
+Array types are used to declare variables which will be used as arrays in the source code. They are only necessary as compiler hints and compile down to basic types in the final binary.
+
+## Struct Types
+
+| Syntax  |s-expression| Native?|
+|:-----:|:---:|:----:|
+| `type abcs = { a: i32, b: i32, c: i32 }` | --- | ❌ |
+
+Struct types are used as compiler hints to Walt when assigning to and accessing structured data in memory.
 
 ## Syntax
 
