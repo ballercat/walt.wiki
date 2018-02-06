@@ -12,6 +12,7 @@
 - Native GC
 
 ## 0.4.0
+- ✅[Correct i64 encoding w/o typecasts](https://github.com/ballercat/walt/pull/78)
 - CLI
 - Global config [meta][refactor]
 - Data section
