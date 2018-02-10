@@ -13,10 +13,10 @@ Walt supports all of the native WebAssembly types. They can be used in expressio
 
 | Syntax  |s-expression| Native?|
 |-----|---|----|
-| `type () => void` | `(type (func))`| ✅ |
-| `type (i32) => void` | `(type (func (param i32)))` | ✅  |
-| `type (i32) => i32` | `(type (func (param i32) (result i32)))` | ✅  |
-| `type lambda (i32) => i32` | `(type (func (param i32 i32) (result i32)))` | ❌  |
+| `type Fun1Type = () => void` | `(type (func))`| ✅ |
+| `type Fun2Type = (i32) => void` | `(type (func (param i32)))` | ✅  |
+| `type Fun3Type = (i32) => i32` | `(type (func (param i32) (result i32)))` | ✅  |
+| `type Closure = Lambda<Func3Type>` | `(type (func (param i32 i32) (result i32)))` | ❌  |
 
 Walt supports all native WebAssembly type definitions. Type definitions are necessary for module imports and function pointers. Lambdas are an exception as they are not natively supported by WebAssembly, a lambda type is encoded with an additional `i32` which is used as a memory offset for the closure environment.
 
