@@ -10,17 +10,23 @@
 - WebGL demo
 - Threads support
 - Native GC
-
-## 0.4.0
-- ✅[Correct i64 encoding w/o typecasts](https://github.com/ballercat/walt/pull/78)
-- CLI
-- Global config [meta][refactor]
-- Data section
 - Static strings, UTF-8
-- Improve metadata [internal][refactor]
+- Data section
+
+## 0.5.0
 - [Nested structs, closures](https://github.com/ballercat/walt/issues/72)
 - [Name section [DX]](https://github.com/ballercat/walt/issues/21)
 - [Destructuring Assignment](https://github.com/ballercat/walt/issues/64)
+- CLI
+- [Nested structs, closures](https://github.com/ballercat/walt/issues/72)
+- [Destructuring Assignment](https://github.com/ballercat/walt/issues/64)
+
+## [0.4.0](https://github.com/ballercat/walt/pull/94)
+- ✅[Correct i64 encoding w/o typecasts](https://github.com/ballercat/walt/pull/78)
+- ✅🐞[Global Array Encoding](https://github.com/ballercat/walt/pull/78)
+- [Name section [DX]](https://github.com/ballercat/walt/issues/21)
+- Global config [meta][refactor]
+- Improve metadata [internal][refactor]
 
 ## 0.3.0 - Alpha
 - ✅[Closures](https://github.com/ballercat/walt/pull/66) 
