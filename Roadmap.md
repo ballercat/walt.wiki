@@ -15,11 +15,8 @@
 
 ## 0.5.0
 - [Nested structs, closures](https://github.com/ballercat/walt/issues/72)
-- [Name section [DX]](https://github.com/ballercat/walt/issues/21)
 - [Destructuring Assignment](https://github.com/ballercat/walt/issues/64)
 - CLI
-- [Nested structs, closures](https://github.com/ballercat/walt/issues/72)
-- [Destructuring Assignment](https://github.com/ballercat/walt/issues/64)
 
 ## [0.4.0](https://github.com/ballercat/walt/pull/94)
 - ✅[Correct i64 encoding w/o typecasts](https://github.com/ballercat/walt/pull/78)
