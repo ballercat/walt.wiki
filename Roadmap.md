@@ -25,8 +25,9 @@
 - ✅[Correct i64 encoding w/o typecasts](https://github.com/ballercat/walt/pull/78)
 - ✅🐞[Global Array Encoding](https://github.com/ballercat/walt/pull/78)
 - [Name section [DX]](https://github.com/ballercat/walt/issues/21)
+- ✅[Memory, Table as generic type](https://github.com/ballercat/walt/issues/89)
 - Global config [meta][refactor]
-- Improve metadata [internal][refactor]
+- ✅[Metadata refactor - code debt](https://github.com/ballercat/walt/pull/97)
 
 ## 0.3.0 - Alpha
 - ✅[Closures](https://github.com/ballercat/walt/pull/66) 
