@@ -18,15 +18,15 @@
 - [Destructuring Assignment](https://github.com/ballercat/walt/issues/64)
 - CLI
 
-## [0.4.0](https://github.com/ballercat/walt/pull/94)
+## ✅[0.4.0](https://github.com/ballercat/walt/pull/94)
 - ✅[Correct i64 encoding w/o typecasts](https://github.com/ballercat/walt/pull/78)
 - ✅🐞[Global Array Encoding](https://github.com/ballercat/walt/pull/78)
-- [Name section [DX]](https://github.com/ballercat/walt/issues/21)
+- ✅[Name section [DX]](https://github.com/ballercat/walt/issues/21)
 - ✅[Memory, Table as generic type](https://github.com/ballercat/walt/issues/89)
-- Global config [meta][refactor]
+- ✅Global config [meta][refactor]
 - ✅[Metadata refactor - code debt](https://github.com/ballercat/walt/pull/97)
 
-## 0.3.0 - Alpha
+## ✅0.3.0 - Alpha
 - ✅[Closures](https://github.com/ballercat/walt/pull/66) 
 - ✅[Monorepo, npm package [meta]](https://github.com/ballercat/walt/pull/53)
 - ✅[Remove generator calls out of the parser](https://github.com/ballercat/walt/issues/51) 
