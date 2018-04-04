@@ -4,19 +4,23 @@
 - Docs [ongoing]
 - LHS expression type inference
 - function level type inference 
-- Expose native wasm math opcodes via `<native-type>.<opcodeName>`
 - Generators
 - Promise Demo
 - WebGL demo
 - Threads support
 - Native GC
-- Static strings, UTF-8
-- Data section
+
 
 ## 0.5.0
+- ✅Static strings
+- ✅Data section
+- ✅Binary NOT operator (~)
+- ✅Logical NOT operator (!)
+- ✅Native load/store operators
+- Imports
+- CLI
 - [Nested structs, closures](https://github.com/ballercat/walt/issues/72)
 - [Destructuring Assignment](https://github.com/ballercat/walt/issues/64)
-- CLI
 
 ## ✅[0.4.0](https://github.com/ballercat/walt/pull/94)
 - ✅[Correct i64 encoding w/o typecasts](https://github.com/ballercat/walt/pull/78)
