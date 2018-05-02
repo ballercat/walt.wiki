@@ -17,8 +17,8 @@
 - ✅Binary NOT operator (~)
 - ✅Logical NOT operator (!)
 - ✅Native load/store operators
-- Imports
-- CLI
+- [Imports](https://github.com/ballercat/walt/pull/113)
+- [CLI](https://github.com/ballercat/walt/pull/113)
 - [Nested structs, closures](https://github.com/ballercat/walt/issues/72)
 - [Destructuring Assignment](https://github.com/ballercat/walt/issues/64)
 
