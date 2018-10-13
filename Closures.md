@@ -1,6 +1,8 @@
 # Intro
 Closures are a very powerful abstraction in JavaScript, because of this Walt supports a very straightforward syntax for working with closures.
 
+**NOTE: The information on how to use and compile the closures plugin is outdated, please see the [closure plugin README](https://github.com/ballercat/walt/tree/master/packages/walt-plugin-syntax-closure) for up to date info**
+
 ## Syntax
 
 A closure is a function which is defined by the ES6-like anonymous arrow function syntax. Unlike regular functions in JavaScript, an inner closure can only be created with an arrow function.
